@@ -1,0 +1,118 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #90baf8;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.to-do-app {
+    background: #fcf8f8;
+    width: 100%;
+    max-width: 540px;
+    padding: 30px 40px 40px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+.to-do-app h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #e6f0ff;
+    border-radius: 30px;
+    padding-left: 20px;
+    margin-bottom: 25px;
+}
+
+#input-box {
+    flex: 1;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 15px 10px;
+    font-size: 16px;
+}
+
+.add-btn {
+    border: none;
+    outline: none;
+    padding: 15px 35px;
+    background-color: #1bbaeb;
+    color: #0b0b0b;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 40px;
+    font-weight: bold;
+}
+
+.add-btn:hover {
+    background-color: #357ab8;
+    color: white;
+}
+
+#list-container {
+    list-style: none;
+    margin-top: 1rem;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f7f9fc;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    transition: background 0.3s ease;
+    cursor: pointer;
+    overflow-wrap: anywhere;
+}
+
+.todo-item:hover {
+    background: #e6f0ff;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+
+.delete-btn {
+    background: none;
+    border: none;
+    color: #e74c3c;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 15px;
+    flex-shrink: 0;
+}
+
+.delete-btn:hover {
+    color: #c0392b;
+}
+@media (max-width: 480px) {
+    .to-do-app {
+        padding: 25px 20px;
+    }
+
+    .add-btn {
+        padding: 13px 22px;
+    }
+}
